@@ -1,0 +1,6 @@
+# Bedrock Parity: fixes for Bedrock players who join through Geyser.
+# Restart the server after changing anything here.
+
+# Lets Bedrock players use an anvil to apply books with enchantments Bedrock doesn't have:
+# Sweeping Edge, and any custom enchantment from a datapack or plugin.
+java-enchantments-in-anvil: true

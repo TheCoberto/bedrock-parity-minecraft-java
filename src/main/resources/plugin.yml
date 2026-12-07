@@ -1,0 +1,7 @@
+name: BedrockParity
+version: '${version}'
+main: com.thecoberto.bedrockparity.BedrockParity
+api-version: '1.21'
+softdepend: [floodgate, Geyser-Spigot]
+description: Fixes for things that work for Java players but not for Bedrock players who join through Geyser.
+author: TheCoberto
