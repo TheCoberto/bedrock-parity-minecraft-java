@@ -12,6 +12,7 @@ public final class BedrockParity extends JavaPlugin {
 	@Override
 	public void onEnable() {
 		saveDefaultConfig();
+		getCommand("offhand").setExecutor(new OffhandCommand());
 		Predicate<Player> bedrock = bedrockCheck();
 		if (bedrock == null) {
 			getLogger().warning("Neither Floodgate nor Geyser is installed, so there are no Bedrock players to fix anything for.");

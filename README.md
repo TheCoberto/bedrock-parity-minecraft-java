@@ -2,7 +2,7 @@
 
 A Paper plugin for servers that let Bedrock players join through [Geyser](https://geysermc.org/). It fixes things that work for Java players but not for Bedrock players.
 
-It needs Floodgate or Geyser on the server (it uses them to tell which players are on Bedrock). Java players are never affected.
+It needs Floodgate or Geyser on the server (it uses them to tell which players are on Bedrock). The fixes never affect Java players.
 
 ## Fixes
 
@@ -19,6 +19,12 @@ How it works: while such a book sits in a Bedrock player's anvil, the plugin add
 - is removed from the book as soon as the book leaves the anvil.
 
 It also covers books that mix a Java-only enchantment with ones the item already has at the same level, and combining two Java-only books into a higher level.
+
+### `/offhand`
+
+Bedrock has no button for moving an item to the off-hand, and its inventory screen only accepts a few items there. `/offhand` swaps the main hand and off-hand items, like pressing F on Java. It works for any item, and anything that blocks the F key (a minigame, for example) blocks the command too.
+
+Everyone can use it, Java players included; the permission is `bedrockparity.offhand`. If a combat plugin blocks commands during fights, add `offhand` to its allowed commands so Bedrock players can swap in a fight like Java players can.
 
 ## Config
 
