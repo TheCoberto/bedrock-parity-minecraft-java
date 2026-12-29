@@ -5,3 +5,12 @@ api-version: '1.21'
 softdepend: [floodgate, Geyser-Spigot]
 description: Fixes for things that work for Java players but not for Bedrock players who join through Geyser.
 author: TheCoberto
+commands:
+  offhand:
+    description: Swaps the items in your main hand and off-hand, like pressing F on Java.
+    usage: /<command>
+    permission: bedrockparity.offhand
+permissions:
+  bedrockparity.offhand:
+    description: Use /offhand
+    default: true
