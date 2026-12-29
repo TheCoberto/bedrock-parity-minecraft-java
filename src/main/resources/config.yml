@@ -4,3 +4,7 @@
 # Lets Bedrock players use an anvil to apply books with enchantments Bedrock doesn't have:
 # Sweeping Edge, and any custom enchantment from a datapack or plugin.
 java-enchantments-in-anvil: true
+
+# Lets Bedrock players use the item in their off-hand (food, rockets, torches and so on) when the
+# item in their main hand does nothing. Bows, crossbows, tridents and spyglasses don't work there.
+offhand-use: true

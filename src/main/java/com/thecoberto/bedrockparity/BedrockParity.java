@@ -18,6 +18,13 @@ public final class BedrockParity extends JavaPlugin {
 			getLogger().warning("Neither Floodgate nor Geyser is installed, so there are no Bedrock players to fix anything for.");
 			return;
 		}
+		if (getConfig().getBoolean("offhand-use", true)) {
+			try {
+				Bukkit.getPluginManager().registerEvents(new OffhandUse(this, bedrock), this);
+			} catch (ReflectiveOperationException | LinkageError e) {
+				getLogger().log(java.util.logging.Level.WARNING, "Off-hand use is off: this Minecraft version needs an update of BedrockParity.", e);
+			}
+		}
 		if (getConfig().getBoolean("java-enchantments-in-anvil", true)) {
 			Bukkit.getPluginManager().registerEvents(new JavaEnchantAnvil(this, bedrock), this);
 		}
