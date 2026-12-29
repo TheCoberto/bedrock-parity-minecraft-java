@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Bedrock players can use the item in their off-hand, not just hold it there: eat, drink, place blocks, throw pearls and use rockets. As on Java, the main hand goes first, so it happens when the main hand item does nothing. New setting: `offhand-use`.
+
 ## 1.1.0
 
 - New `/offhand` command: swaps the items in your main hand and off-hand, like pressing F on Java. Bedrock has no button for it.

@@ -26,6 +26,20 @@ Bedrock has no button for moving an item to the off-hand, and its inventory scre
 
 Everyone can use it, Java players included; the permission is `bedrockparity.offhand`. If a combat plugin blocks commands during fights, add `offhand` to its allowed commands so Bedrock players can swap in a fight like Java players can.
 
+### Using off-hand items
+
+A Java client tries the main hand first and, if that does nothing, the off-hand. Geyser only sends the main hand (and shields), so food, rockets or torches in a Bedrock player's off-hand did nothing. With this plugin the server uses the off-hand item when the main hand item has no use of its own: eat with a sword in hand, place torches with a pickaxe, boost with a rocket.
+
+It goes through the server's normal "use item" handling, so land claims and other protection apply as usual.
+
+Limits:
+
+- Bows, crossbows, tridents, spears, goat horns, brushes and spyglasses don't work in the off-hand: the Bedrock client doesn't say when the player lets go.
+- One tap eats or drinks the whole item. Attacking, mining or switching items stops it.
+- With an empty main hand, tapping a block works but tapping the air does nothing.
+- It doesn't cover using the off-hand item on a mob or player.
+- It uses the server's own classes. If a Minecraft update changes them, this part turns itself off with a warning in the console.
+
 ## Config
 
 `plugins/BedrockParity/config.yml`. Restart the server after changing it.
@@ -33,6 +47,7 @@ Everyone can use it, Java players included; the permission is `bedrockparity.off
 | Setting | Default | What it does |
 | --- | --- | --- |
 | `java-enchantments-in-anvil` | `true` | The anvil fix above |
+| `offhand-use` | `true` | Using off-hand items, above |
 
 ## Building
 
